@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Pregunta Especial 💖</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      text-align: center;
+      padding: 50px;
+      color: #333;
+    }
+    h1 {
+      color: #e91e63;
+      font-size: 2.5em;
+    }
+    #mensaje {
+      font-size: 1.5em;
+      margin: 20px;
+      color: #444;
+    }
+    button {
+      background-color: #e91e63;
+      border: none;
+      color: white;
+      padding: 15px 30px;
+      margin: 10px;
+      font-size: 1.2em;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #c2185b;
+    }
+    #final {
+      font-size: 2em;
+      color: #4caf50;
+      margin-top: 30px;
+    }
+    a {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      background-color: #2196f3;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-size: 1.1em;
+      transition: 0.3s;
+    }
+    a:hover {
+      background-color: #1976d2;
+    }
+  </style>
+</head>
+<body>
+  <h1>💖 Pregunta Importante 💖</h1>
+  <div id="mensaje">¿Quieres ser mi novia? 1: sí  2: no</div>
+  <button onclick="responder(1)">Sí</button>
+  <button onclick="responder(2)">No</button>
+  <div id="final"></div>
+
+  <!-- Enlace al código Java -->
+  <a href="PArUstesLosquieroylosAmo.java" target="_blank">📂 Ver el código Java original</a>
+
+  <script>
+    let mensajes = [
+      "¿Quieres ser mi novia? 1: sí  2: no",
+      "¿quieres ser mi novia ? 1: si  2: no",
+      "di que sí, tú quieres y yo quiero 💕",
+      "vamos, di que sí......",
+      "si no dices que sí me voy a poner triste 😢",
+      "¿enserio no? di que sí 🙏",
+      "¿no quieres ser el novio para toda la vida de este loco?",
+      "no tienes más opción jajajaja 😆",
+      "pero cómo, si no estaba la opción :( , vamos di que síii por favor",
+      "última oportunidad 😔",
+      "bueno, ya se terminó todo... pero... ¿segura?",
+      "¿la última? 😳",
+      "vas a ser mía te lo prometo, pero dale 💖",
+      "el que diga que no, no se baña 🚿",
+    ];
+
+    let contador = 0;
+
+    function responder(opcion) {
+      if (opcion === 1) {
+        document.getElementById("final").innerHTML =
+          "¡Genial, aceptaste! 💍 Ahora eres mi novia y futura esposa 💖";
+        document.getElementById("mensaje").style.display = "none";
+      } else {
+        contador++;
+        document.getElementById("mensaje").innerHTML =
+          mensajes[contador % mensajes.length];
+      }
+    }
+  </script>
+</body>
+</html>
